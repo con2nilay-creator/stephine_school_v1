@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; background:#f7f3ea; color:#16233b; font-family:'Source Sans 3',sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:#12294d; }
+  a:hover { color:#b8891f; }
+  * { box-sizing:border-box; }
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#16233b;">
+  <dc-import name="SiteHeader" active="home" hint-size="100%,74px"></dc-import>
+
+  <!-- HERO -->
+  <section style="position:relative;background:linear-gradient(180deg,#0b1c38 0%,#12294d 100%);color:#fff;overflow:hidden;">
+    <div style="position:absolute;inset:0;opacity:0.06;background-image:radial-gradient(circle at 1px 1px,#c69a3f 1.5px,transparent 0);background-size:26px 26px;"></div>
+    <div style="max-width:1200px;margin:0 auto;padding:76px 28px 84px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;position:relative;">
+      <div>
+        <span style="display:inline-flex;align-items:center;gap:8px;background:rgba(198,154,63,0.15);border:1px solid rgba(198,154,63,0.45);color:#e2c583;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:8px 16px;border-radius:24px;">Admissions Open &middot; 2026&ndash;27</span>
+        <h1 style="font-family:'Playfair Display',serif;font-weight:800;font-size:56px;line-height:1.08;margin:24px 0 0;letter-spacing:-0.5px;">Where academic excellence meets nurturing care.</h1>
+        <p style="font-size:19px;line-height:1.65;color:#c3cdde;margin:22px 0 0;max-width:520px;">A State Board co-educational school in Panvel, Navi Mumbai &mdash; guiding students from Primary through Secondary with a 21:1 student&ndash;teacher ratio and personal attention for every learner.</p>
+        <div style="display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;">
+          <a href="Admissions.dc.html" style="text-decoration:none;background:#c69a3f;color:#12294d;font-weight:700;font-size:16px;padding:15px 30px;border-radius:9px;box-shadow:0 6px 20px rgba(198,154,63,0.35);" style-hover="text-decoration:none;background:#d9b871;color:#12294d;font-weight:700;font-size:16px;padding:15px 30px;border-radius:9px;box-shadow:0 10px 28px rgba(198,154,63,0.5);">Enquire About Admission</a>
+          <a href="About.dc.html" style="text-decoration:none;background:transparent;color:#fff;font-weight:600;font-size:16px;padding:15px 28px;border-radius:9px;border:1.5px solid rgba(255,255,255,0.3);" style-hover="text-decoration:none;background:rgba(255,255,255,0.08);color:#fff;font-weight:600;font-size:16px;padding:15px 28px;border-radius:9px;border:1.5px solid rgba(255,255,255,0.55);">Explore the School</a>
+        </div>
+        <div style="display:flex;gap:30px;margin-top:44px;">
+          <div><div style="font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#e2c583;">4.6&#9733;</div><div style="font-size:13px;color:#9fadc2;margin-top:2px;">parent rating</div></div>
+          <div style="width:1px;background:rgba(255,255,255,0.14);"></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#e2c583;">171</div><div style="font-size:13px;color:#9fadc2;margin-top:2px;">students enrolled</div></div>
+          <div style="width:1px;background:rgba(255,255,255,0.14);"></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#e2c583;">21:1</div><div style="font-size:13px;color:#9fadc2;margin-top:2px;">student&ndash;teacher</div></div>
+        </div>
+      </div>
+      <div style="position:relative;">
+        <div style="aspect-ratio:4/3.4;border-radius:16px;border:1px solid rgba(255,255,255,0.15);background-color:#0f2444;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,0.05) 0 2px,transparent 2px 16px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 30px 60px rgba(0,0,0,0.4);">
+          <span style="font-family:monospace;font-size:13px;color:#8ea3c4;letter-spacing:1px;">[ campus photo ]</span>
+          <span style="font-family:monospace;font-size:11px;color:#5f739a;">720 &times; 620 &middot; drop image</span>
+        </div>
+        <div style="position:absolute;bottom:-22px;left:-22px;background:#fff;color:#16233b;border-radius:12px;padding:16px 20px;box-shadow:0 18px 40px rgba(0,0,0,0.3);display:flex;align-items:center;gap:13px;">
+          <span style="width:40px;height:40px;border-radius:8px;background:#f0e6cf;display:flex;align-items:center;justify-content:center;font-size:20px;">&#127891;</span>
+          <div><div style="font-weight:700;font-size:15px;">State Board</div><div style="font-size:12.5px;color:#5a6577;">Primary &middot; Upper Primary &middot; Secondary</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT STRIP -->
+  <section style="background:#fff;border-bottom:1px solid #ece4d3;">
+    <div style="max-width:1200px;margin:0 auto;padding:34px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;">
+      <div style="display:flex;align-items:center;gap:14px;"><span style="font-size:26px;">&#129309;</span><div><div style="font-weight:700;font-size:15px;">Co-educational</div><div style="font-size:13px;color:#5a6577;">Boys &amp; girls together</div></div></div>
+      <div style="display:flex;align-items:center;gap:14px;"><span style="font-size:26px;">&#128218;</span><div><div style="font-weight:700;font-size:15px;">State Board</div><div style="font-size:13px;color:#5a6577;">Recognised curriculum</div></div></div>
+      <div style="display:flex;align-items:center;gap:14px;"><span style="font-size:26px;">&#128105;&#8205;&#127979;</span><div><div style="font-weight:700;font-size:15px;">21:1 Ratio</div><div style="font-size:13px;color:#5a6577;">Personal attention</div></div></div>
+      <div style="display:flex;align-items:center;gap:14px;"><span style="font-size:26px;">&#127970;</span><div><div style="font-weight:700;font-size:15px;">15 Classrooms</div><div style="font-size:13px;color:#5a6577;">Good building condition</div></div></div>
+    </div>
+  </section>
+
+  <!-- LEVELS -->
+  <section style="max-width:1200px;margin:0 auto;padding:84px 28px 20px;">
+    <div style="text-align:center;max-width:640px;margin:0 auto;">
+      <span style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b8891f;">Levels of Schooling</span>
+      <h2 style="font-family:'Playfair Display',serif;font-weight:700;font-size:40px;margin:14px 0 12px;color:#12294d;line-height:1.15;">A continuous journey, early years to Secondary</h2>
+      <p style="font-size:17px;color:#5a6577;line-height:1.65;margin:0;">One school, three connected stages &mdash; each building on the last so students grow with familiar teachers and consistent values.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px;">
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:34px 30px;box-shadow:0 4px 20px rgba(18,41,77,0.05);" style-hover="background:#fff;border:1px solid #c69a3f;border-radius:16px;padding:34px 30px;box-shadow:0 16px 40px rgba(18,41,77,0.12);transform:translateY(-4px);transition:all .2s;">
+        <span style="display:inline-flex;width:52px;height:52px;border-radius:12px;background:#eef3fb;align-items:center;justify-content:center;font-size:26px;">&#129528;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-weight:700;font-size:24px;color:#12294d;margin:20px 0 6px;">Primary</h3>
+        <p style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#b8891f;margin:0 0 12px;">Grades 1 &ndash; 5</p>
+        <p style="font-size:15px;color:#5a6577;line-height:1.65;margin:0;">Foundational literacy, numeracy and curiosity, taught through play and structure in a caring classroom.</p>
+        <a href="Admissions.dc.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-weight:700;font-size:14.5px;text-decoration:none;color:#12294d;">Enquire &rarr;</a>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:34px 30px;box-shadow:0 4px 20px rgba(18,41,77,0.05);" style-hover="background:#fff;border:1px solid #c69a3f;border-radius:16px;padding:34px 30px;box-shadow:0 16px 40px rgba(18,41,77,0.12);transform:translateY(-4px);transition:all .2s;">
+        <span style="display:inline-flex;width:52px;height:52px;border-radius:12px;background:#eef3fb;align-items:center;justify-content:center;font-size:26px;">&#128300;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-weight:700;font-size:24px;color:#12294d;margin:20px 0 6px;">Upper Primary</h3>
+        <p style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#b8891f;margin:0 0 12px;">Grades 6 &ndash; 8</p>
+        <p style="font-size:15px;color:#5a6577;line-height:1.65;margin:0;">Subject depth in sciences, languages and social studies, with projects that build independent thinking.</p>
+        <a href="Admissions.dc.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-weight:700;font-size:14.5px;text-decoration:none;color:#12294d;">Enquire &rarr;</a>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:34px 30px;box-shadow:0 4px 20px rgba(18,41,77,0.05);" style-hover="background:#fff;border:1px solid #c69a3f;border-radius:16px;padding:34px 30px;box-shadow:0 16px 40px rgba(18,41,77,0.12);transform:translateY(-4px);transition:all .2s;">
+        <span style="display:inline-flex;width:52px;height:52px;border-radius:12px;background:#eef3fb;align-items:center;justify-content:center;font-size:26px;">&#127891;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-weight:700;font-size:24px;color:#12294d;margin:20px 0 6px;">Secondary</h3>
+        <p style="font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#b8891f;margin:0 0 12px;">Grades 9 &ndash; 10</p>
+        <p style="font-size:15px;color:#5a6577;line-height:1.65;margin:0;">Focused State Board board-exam preparation with mentoring to help every student meet their potential.</p>
+        <a href="Admissions.dc.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-weight:700;font-size:14.5px;text-decoration:none;color:#12294d;">Enquire &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section style="max-width:1200px;margin:80px auto 0;padding:0 28px;">
+    <div style="background:#12294d;border-radius:20px;padding:52px 40px;color:#fff;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;opacity:0.07;background-image:radial-gradient(circle at 1px 1px,#c69a3f 1.5px,transparent 0);background-size:24px 24px;"></div>
+      <div style="position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;text-align:center;">
+        <div><div style="font-family:'Playfair Display',serif;font-size:42px;font-weight:800;color:#e2c583;">171</div><div style="font-size:13.5px;color:#b6c2d6;margin-top:4px;letter-spacing:0.5px;">Total Students</div></div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:42px;font-weight:800;color:#e2c583;">72</div><div style="font-size:13.5px;color:#b6c2d6;margin-top:4px;letter-spacing:0.5px;">Girls</div></div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:42px;font-weight:800;color:#e2c583;">99</div><div style="font-size:13.5px;color:#b6c2d6;margin-top:4px;letter-spacing:0.5px;">Boys</div></div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:42px;font-weight:800;color:#e2c583;">8</div><div style="font-size:13.5px;color:#b6c2d6;margin-top:4px;letter-spacing:0.5px;">Teachers</div></div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:42px;font-weight:800;color:#e2c583;">15</div><div style="font-size:13.5px;color:#b6c2d6;margin-top:4px;letter-spacing:0.5px;">Classrooms</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITIES -->
+  <section style="max-width:1200px;margin:0 auto;padding:84px 28px 20px;display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center;">
+    <div>
+      <div style="aspect-ratio:4/3;border-radius:16px;background-color:#eef1ea;background-image:repeating-linear-gradient(135deg,rgba(18,41,77,0.05) 0 2px,transparent 2px 16px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:1px solid #e0dccf;">
+        <span style="font-family:monospace;font-size:13px;color:#8a9078;letter-spacing:1px;">[ classroom / campus ]</span>
+        <span style="font-family:monospace;font-size:11px;color:#a8ac9c;">560 &times; 420 &middot; drop image</span>
+      </div>
+    </div>
+    <div>
+      <span style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b8891f;">Campus &amp; Facilities</span>
+      <h2 style="font-family:'Playfair Display',serif;font-weight:700;font-size:38px;margin:14px 0 14px;color:#12294d;line-height:1.15;">A safe, well-equipped place to learn</h2>
+      <p style="font-size:16.5px;color:#5a6577;line-height:1.65;margin:0 0 26px;">Our private campus is in good condition with dedicated academic and infrastructure resources supporting every school day.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid #ece4d3;border-radius:12px;padding:18px;"><span style="font-size:22px;">&#128421;</span><div><div style="font-weight:700;font-size:15px;">Academic &middot; Internet</div><div style="font-size:13.5px;color:#5a6577;">Connected learning resources</div></div></div>
+        <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid #ece4d3;border-radius:12px;padding:18px;"><span style="font-size:22px;">&#128704;</span><div><div style="font-weight:700;font-size:15px;">Infrastructure &middot; Washrooms</div><div style="font-size:13.5px;color:#5a6577;">Clean, maintained facilities</div></div></div>
+        <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid #ece4d3;border-radius:12px;padding:18px;"><span style="font-size:22px;">&#127970;</span><div><div style="font-weight:700;font-size:15px;">15 Classrooms</div><div style="font-size:13.5px;color:#5a6577;">Private building, good condition</div></div></div>
+        <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid #ece4d3;border-radius:12px;padding:18px;"><span style="font-size:22px;">&#128737;</span><div><div style="font-weight:700;font-size:15px;">Managed Privately</div><div style="font-size:13.5px;color:#5a6577;">Private Unaided school</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section style="background:#fff;border-top:1px solid #ece4d3;border-bottom:1px solid #ece4d3;margin-top:84px;">
+    <div style="max-width:1200px;margin:0 auto;padding:78px 28px;">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:44px;">
+        <div>
+          <span style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b8891f;">What Parents Say</span>
+          <h2 style="font-family:'Playfair Display',serif;font-weight:700;font-size:38px;margin:14px 0 0;color:#12294d;">Trusted by our community</h2>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;background:#f7f3ea;border:1px solid #ece4d3;border-radius:14px;padding:16px 22px;">
+          <div style="font-family:'Playfair Display',serif;font-size:38px;font-weight:800;color:#12294d;line-height:1;">4.6</div>
+          <div><div style="color:#c69a3f;font-size:16px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9734;</div><div style="font-size:13px;color:#5a6577;margin-top:2px;">Parent rating</div></div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+        <figure style="margin:0;background:#f7f3ea;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+          <div style="color:#c69a3f;font-size:15px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#2a374d;font-style:italic;">&ldquo;The teachers know my daughter by name and genuinely care. The small class sizes make a real difference.&rdquo;</blockquote>
+          <figcaption style="margin-top:18px;font-size:14px;color:#5a6577;"><span style="font-weight:700;color:#12294d;">Parent</span> &middot; Grade 4</figcaption>
+        </figure>
+        <figure style="margin:0;background:#f7f3ea;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+          <div style="color:#c69a3f;font-size:15px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#2a374d;font-style:italic;">&ldquo;A disciplined, safe environment with a good balance of academics and activities. We&rsquo;re very happy here.&rdquo;</blockquote>
+          <figcaption style="margin-top:18px;font-size:14px;color:#5a6577;"><span style="font-weight:700;color:#12294d;">Parent</span> &middot; Grade 7</figcaption>
+        </figure>
+        <figure style="margin:0;background:#f7f3ea;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+          <div style="color:#c69a3f;font-size:15px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <blockquote style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#2a374d;font-style:italic;">&ldquo;Strong Secondary preparation. The staff supported my son right through his board exams.&rdquo;</blockquote>
+          <figcaption style="margin-top:18px;font-size:14px;color:#5a6577;"><span style="font-weight:700;color:#12294d;">Parent</span> &middot; Grade 10</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="max-width:1200px;margin:0 auto;padding:80px 28px;">
+    <div style="background:linear-gradient(120deg,#0b1c38,#1b3a6b);border-radius:20px;padding:60px 48px;text-align:center;color:#fff;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;opacity:0.08;background-image:radial-gradient(circle at 1px 1px,#c69a3f 1.5px,transparent 0);background-size:24px 24px;"></div>
+      <div style="position:relative;">
+        <h2 style="font-family:'Playfair Display',serif;font-weight:700;font-size:40px;margin:0 0 14px;">Ready to join Stephin International?</h2>
+        <p style="font-size:18px;color:#c3cdde;margin:0 auto 30px;max-width:560px;line-height:1.6;">Send an enquiry for Primary, Upper Primary or Secondary and our admissions team will get back to you.</p>
+        <a href="Admissions.dc.html" style="text-decoration:none;background:#c69a3f;color:#12294d;font-weight:700;font-size:17px;padding:16px 36px;border-radius:10px;display:inline-block;box-shadow:0 8px 24px rgba(198,154,63,0.4);" style-hover="text-decoration:none;background:#d9b871;color:#12294d;font-weight:700;font-size:17px;padding:16px 36px;border-radius:10px;display:inline-block;box-shadow:0 12px 32px rgba(198,154,63,0.55);">Start Your Enquiry</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+</body>
+</html>

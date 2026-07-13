@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; background:#f7f3ea; color:#16233b; font-family:'Source Sans 3',sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:#12294d; } a:hover { color:#b8891f; }
+  * { box-sizing:border-box; }
+  input, select, textarea { font-family:'Source Sans 3',sans-serif; }
+  input:focus, select:focus, textarea:focus { outline:none; border-color:#c69a3f !important; box-shadow:0 0 0 3px rgba(198,154,63,0.18); }
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#16233b;">
+  <dc-import name="SiteHeader" active="admissions" hint-size="100%,74px"></dc-import>
+
+  <!-- PAGE HERO -->
+  <section style="background:linear-gradient(180deg,#0b1c38,#12294d);color:#fff;">
+    <div style="max-width:1200px;margin:0 auto;padding:60px 28px 66px;">
+      <div style="font-size:13px;color:#9fadc2;"><a href="Home.dc.html" style="color:#9fadc2;text-decoration:none;">Home</a> &nbsp;/&nbsp; Admissions</div>
+      <h1 style="font-family:'Playfair Display',serif;font-weight:800;font-size:48px;margin:16px 0 12px;line-height:1.1;">Admissions 2026&ndash;27</h1>
+      <p style="font-size:19px;color:#c3cdde;max-width:680px;line-height:1.6;margin:0;">A structured, fair and transparent process. We welcome applications from students of all backgrounds &mdash; send an enquiry for your child&rsquo;s level below.</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section style="max-width:1200px;margin:0 auto;padding:70px 28px 20px;">
+    <div style="text-align:center;margin-bottom:46px;">
+      <span style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b8891f;">How It Works</span>
+      <h2 style="font-family:'Playfair Display',serif;font-weight:700;font-size:36px;color:#12294d;margin:12px 0 0;">Four simple steps</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px;">
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <div style="width:44px;height:44px;border-radius:11px;background:#12294d;color:#e2c583;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:20px;">1</div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">Submit an enquiry</h3>
+        <p style="font-size:14.5px;color:#5a6577;line-height:1.6;margin:0;">Fill in the form for your child&rsquo;s level &mdash; Primary, Upper Primary or Secondary.</p>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <div style="width:44px;height:44px;border-radius:11px;background:#12294d;color:#e2c583;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:20px;">2</div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">We call you back</h3>
+        <p style="font-size:14.5px;color:#5a6577;line-height:1.6;margin:0;">Our admissions team reaches out at your preferred time to discuss fees and documents.</p>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <div style="width:44px;height:44px;border-radius:11px;background:#12294d;color:#e2c583;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:20px;">3</div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">School visit</h3>
+        <p style="font-size:14.5px;color:#5a6577;line-height:1.6;margin:0;">Tour the school, meet teachers and complete a short interaction with your child.</p>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <div style="width:44px;height:44px;border-radius:11px;background:#12294d;color:#e2c583;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:20px;">4</div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">Confirm admission</h3>
+        <p style="font-size:14.5px;color:#5a6577;line-height:1.6;margin:0;">Submit documents, pay fees and secure your child&rsquo;s place for the academic year.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENQUIRY -->
+  <section style="max-width:1200px;margin:0 auto;padding:70px 28px 20px;">
+    <div style="display:grid;grid-template-columns:0.8fr 1.2fr;gap:44px;align-items:start;">
+      <div>
+        <span style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b8891f;">Enquiry Form</span>
+        <h2 style="font-family:'Playfair Display',serif;font-weight:700;font-size:34px;color:#12294d;margin:12px 0 16px;line-height:1.2;">Enquire by level of schooling</h2>
+        <p style="font-size:16px;color:#5a6577;line-height:1.7;margin:0 0 26px;">Choose the level your child is joining and share a few details. There&rsquo;s a dedicated form for each stage so we can guide you accurately.</p>
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div style="display:flex;gap:13px;align-items:flex-start;"><span style="color:#c69a3f;font-size:18px;font-weight:800;">&#10003;</span><div><div style="font-weight:700;color:#12294d;">No obligation</div><div style="font-size:14px;color:#5a6577;">An enquiry simply starts the conversation.</div></div></div>
+          <div style="display:flex;gap:13px;align-items:flex-start;"><span style="color:#c69a3f;font-size:18px;font-weight:800;">&#10003;</span><div><div style="font-weight:700;color:#12294d;">Quick response</div><div style="font-size:14px;color:#5a6577;">We call back during school hours, Mon&ndash;Sat.</div></div></div>
+          <div style="display:flex;gap:13px;align-items:flex-start;"><span style="color:#c69a3f;font-size:18px;font-weight:800;">&#10003;</span><div><div style="font-weight:700;color:#12294d;">Prefer to talk now?</div><div style="font-size:14px;color:#5a6577;">Call <a href="tel:+910000000000" style="color:#b8891f;font-weight:600;">+91 00000 00000</a> or use WhatsApp.</div></div></div>
+        </div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:18px;box-shadow:0 12px 40px rgba(18,41,77,0.08);overflow:hidden;">
+        <!-- TABS -->
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;background:#f2ecdd;border-bottom:1px solid #ece4d3;">
+          <button onClick="{{ setPrimary }}" style="{{ tabPrimaryStyle }}">Primary</button>
+          <button onClick="{{ setUpper }}" style="{{ tabUpperStyle }}">Upper Primary</button>
+          <button onClick="{{ setSecondary }}" style="{{ tabSecondaryStyle }}">Secondary</button>
+        </div>
+
+        <div style="padding:32px;">
+          <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+            <div style="text-align:center;padding:26px 10px;">
+              <div style="width:64px;height:64px;border-radius:50%;background:#e9f6ee;border:1px solid #bfe6cd;color:#1f9d55;display:flex;align-items:center;justify-content:center;font-size:32px;margin:0 auto 18px;">&#10003;</div>
+              <h3 style="font-family:'Playfair Display',serif;font-size:26px;color:#12294d;margin:0 0 10px;">Enquiry received!</h3>
+              <p style="font-size:16px;color:#5a6577;line-height:1.7;margin:0 auto 24px;max-width:420px;">Thank you. We&rsquo;ve logged your <strong style="color:#12294d;">{{ curLabel }}</strong> enquiry and our admissions team will call you back{{ callbackNote }}.</p>
+              <button onClick="{{ resetForm }}" style="background:#12294d;color:#fff;border:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:9px;cursor:pointer;">Submit another enquiry</button>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ showForm }}" hint-placeholder-val="{{ true }}">
+            <div style="display:flex;align-items:center;gap:10px;background:#f7f3ea;border:1px solid #ece4d3;border-radius:10px;padding:12px 16px;margin-bottom:22px;">
+              <span style="font-size:20px;">&#127891;</span>
+              <div><div style="font-weight:700;color:#12294d;font-size:15px;">{{ curLabel }} enquiry</div><div style="font-size:13px;color:#5a6577;">{{ curBlurb }}</div></div>
+            </div>
+            <form onSubmit="{{ onSubmit }}">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+                <div>
+                  <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Parent / Guardian name *</label>
+                  <input required value="{{ form.parent }}" onChange="{{ onParent }}" placeholder="Full name" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;">
+                </div>
+                <div>
+                  <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Student name *</label>
+                  <input required value="{{ form.student }}" onChange="{{ onStudent }}" placeholder="Child&rsquo;s full name" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;">
+                </div>
+                <div>
+                  <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Phone *</label>
+                  <input required type="tel" value="{{ form.phone }}" onChange="{{ onPhone }}" placeholder="+91 00000 00000" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;">
+                </div>
+                <div>
+                  <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Email</label>
+                  <input type="email" value="{{ form.email }}" onChange="{{ onEmail }}" placeholder="you@example.com" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;">
+                </div>
+                <div>
+                  <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Grade seeking admission *</label>
+                  <select required value="{{ form.grade }}" onChange="{{ onGrade }}" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;">
+                    <option value="">Select grade</option>
+                    <sc-for list="{{ gradeOptions }}" as="g" hint-placeholder-count="3">
+                      <option value="{{ g }}">{{ g }}</option>
+                    </sc-for>
+                  </select>
+                </div>
+                <div>
+                  <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Preferred callback time</label>
+                  <select value="{{ form.callback }}" onChange="{{ onCallback }}" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;">
+                    <option value="">Any time</option>
+                    <option value="Morning (8am–11am)">Morning (8am&ndash;11am)</option>
+                    <option value="Midday (11am–2pm)">Midday (11am&ndash;2pm)</option>
+                  </select>
+                </div>
+              </div>
+              <div style="margin-top:16px;">
+                <label style="display:block;font-size:13px;font-weight:700;color:#3a4759;margin-bottom:6px;">Message / questions</label>
+                <textarea value="{{ form.message }}" onChange="{{ onMessage }}" rows="3" placeholder="Anything you&rsquo;d like us to know or ask about" style="width:100%;padding:12px 14px;border:1.5px solid #e2dac9;border-radius:9px;font-size:15px;background:#fdfbf6;resize:vertical;"></textarea>
+              </div>
+              <div style="display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap;">
+                <button type="submit" style="background:#c69a3f;color:#12294d;border:none;font-weight:700;font-size:16px;padding:14px 32px;border-radius:9px;cursor:pointer;box-shadow:0 4px 14px rgba(198,154,63,0.35);">Send {{ curLabel }} Enquiry</button>
+                <span style="font-size:12.5px;color:#8a93a3;">We&rsquo;ll never share your details.</span>
+              </div>
+            </form>
+          </sc-if>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section style="max-width:1200px;margin:0 auto;padding:60px 28px 90px;">
+    <div style="background:#fff;border:1px solid #ece4d3;border-radius:18px;padding:36px 40px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;">
+      <div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:#12294d;margin:0 0 6px;">Admissions office hours</h3>
+        <p style="font-size:15px;color:#5a6577;margin:0;">Walk in during school hours or send an enquiry any time.</p>
+      </div>
+      <div style="display:flex;gap:14px;">
+        <div style="background:#f7f3ea;border:1px solid #ece4d3;border-radius:12px;padding:16px 24px;text-align:center;"><div style="font-weight:700;color:#12294d;">Mon &ndash; Sat</div><div style="color:#b8891f;font-weight:700;font-size:15px;margin-top:2px;">8:00 AM &ndash; 2:00 PM</div></div>
+        <div style="background:#f7f3ea;border:1px solid #ece4d3;border-radius:12px;padding:16px 24px;text-align:center;"><div style="font-weight:700;color:#12294d;">Sunday</div><div style="color:#8a93a3;font-weight:600;font-size:15px;margin-top:2px;">Closed</div></div>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    tab: 'primary',
+    submitted: false,
+    form: { parent:'', student:'', phone:'', email:'', grade:'', callback:'', message:'' },
+  };
+
+  levels = {
+    primary:   { label:'Primary',       grades:['Grade 1','Grade 2','Grade 3','Grade 4','Grade 5'], blurb:'Grades 1\u20135 \u00b7 foundational years' },
+    upper:     { label:'Upper Primary', grades:['Grade 6','Grade 7','Grade 8'],                     blurb:'Grades 6\u20138 \u00b7 subject depth' },
+    secondary: { label:'Secondary',     grades:['Grade 9','Grade 10'],                              blurb:'Grades 9\u201310 \u00b7 board preparation' },
+  };
+
+  setTab(t) {
+    this.setState({ tab: t, submitted: false, form: { ...this.state.form, grade: '' } });
+  }
+
+  setField(k, v) {
+    this.setState({ form: { ...this.state.form, [k]: v } });
+  }
+
+  renderVals() {
+    const cur = this.levels[this.state.tab];
+    const tabBase = { border:'none', background:'transparent', cursor:'pointer', padding:'16px 8px', fontSize:'15px', fontWeight:700, color:'#7a8091', borderBottom:'3px solid transparent', fontFamily:"'Source Sans 3',sans-serif" };
+    const tabOn = { ...tabBase, background:'#ffffff', color:'#12294d', borderBottom:'3px solid #c69a3f' };
+    const cb = this.state.form.callback;
+    return {
+      submitted: this.state.submitted,
+      showForm: !this.state.submitted,
+      curLabel: cur.label,
+      curBlurb: cur.blurb,
+      gradeOptions: cur.grades,
+      callbackNote: cb ? (' \u2014 preferred time: ' + cb) : '',
+      form: this.state.form,
+      tabPrimaryStyle:   this.state.tab === 'primary'   ? tabOn : tabBase,
+      tabUpperStyle:     this.state.tab === 'upper'     ? tabOn : tabBase,
+      tabSecondaryStyle: this.state.tab === 'secondary' ? tabOn : tabBase,
+      setPrimary:   () => this.setTab('primary'),
+      setUpper:     () => this.setTab('upper'),
+      setSecondary: () => this.setTab('secondary'),
+      onParent:   (e) => this.setField('parent', e.target.value),
+      onStudent:  (e) => this.setField('student', e.target.value),
+      onPhone:    (e) => this.setField('phone', e.target.value),
+      onEmail:    (e) => this.setField('email', e.target.value),
+      onGrade:    (e) => this.setField('grade', e.target.value),
+      onCallback: (e) => this.setField('callback', e.target.value),
+      onMessage:  (e) => this.setField('message', e.target.value),
+      onSubmit:   (e) => { e.preventDefault(); this.setState({ submitted: true }); },
+      resetForm:  () => this.setState({ submitted:false, form:{ parent:'', student:'', phone:'', email:'', grade:'', callback:'', message:'' } }),
+    };
+  }
+}
+</script>
+</body>
+</html>

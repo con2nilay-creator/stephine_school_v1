@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; background:#f7f3ea; color:#16233b; font-family:'Source Sans 3',sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:#12294d; } a:hover { color:#b8891f; }
+  * { box-sizing:border-box; }
+  input, textarea { font-family:'Source Sans 3',sans-serif; }
+  input:focus, textarea:focus { outline:none; border-color:#c69a3f !important; box-shadow:0 0 0 3px rgba(198,154,63,0.18); }
+  input::placeholder, textarea::placeholder { color:#9fb0c8; }
+</style>
+</helmet>
+<div style="font-family:'Source Sans 3',sans-serif;color:#16233b;">
+  <dc-import name="SiteHeader" active="contact" hint-size="100%,74px"></dc-import>
+
+  <!-- PAGE HERO -->
+  <section style="background:linear-gradient(180deg,#0b1c38,#12294d);color:#fff;">
+    <div style="max-width:1200px;margin:0 auto;padding:60px 28px 66px;">
+      <div style="font-size:13px;color:#9fadc2;"><a href="Home.dc.html" style="color:#9fadc2;text-decoration:none;">Home</a> &nbsp;/&nbsp; Contact</div>
+      <h1 style="font-family:'Playfair Display',serif;font-weight:800;font-size:48px;margin:16px 0 12px;line-height:1.1;">Get in Touch</h1>
+      <p style="font-size:19px;color:#c3cdde;max-width:640px;line-height:1.6;margin:0;">Visit us near Krishna Mandir in Panvel, call the office, or drop us a message &mdash; we&rsquo;re glad to help.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT CARDS -->
+  <section style="max-width:1200px;margin:0 auto;padding:64px 28px 20px;">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px;">
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <span style="width:46px;height:46px;border-radius:11px;background:#eef3fb;display:flex;align-items:center;justify-content:center;font-size:22px;">&#128205;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">Address</h3>
+        <p style="font-size:14.5px;color:#5a6577;line-height:1.6;margin:0;">Near Krishna Mandir, Panvel, Navi Mumbai, Maharashtra 410206</p>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <span style="width:46px;height:46px;border-radius:11px;background:#eef3fb;display:flex;align-items:center;justify-content:center;font-size:22px;">&#128222;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">Phone</h3>
+        <a href="tel:+910000000000" style="font-size:14.5px;color:#b8891f;font-weight:600;text-decoration:none;">+91 00000 00000</a>
+        <p style="font-size:13px;color:#8a93a3;margin:6px 0 0;">Mon&ndash;Sat, 8am&ndash;2pm</p>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <span style="width:46px;height:46px;border-radius:11px;background:#eef3fb;display:flex;align-items:center;justify-content:center;font-size:22px;">&#9993;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">Email</h3>
+        <a href="mailto:stephinschool@gmail.com" style="font-size:14px;color:#b8891f;font-weight:600;text-decoration:none;word-break:break-all;">stephinschool@gmail.com</a>
+      </div>
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:16px;padding:28px;">
+        <span style="width:46px;height:46px;border-radius:11px;background:#eef3fb;display:flex;align-items:center;justify-content:center;font-size:22px;">&#128336;</span>
+        <h3 style="font-family:'Playfair Display',serif;font-size:19px;color:#12294d;margin:18px 0 6px;">Hours</h3>
+        <p style="font-size:14.5px;color:#5a6577;line-height:1.6;margin:0;">Mon&ndash;Sat 8:00 AM &ndash; 2:00 PM<br>Sunday closed</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP + FORM -->
+  <section style="max-width:1200px;margin:0 auto;padding:44px 28px 90px;">
+    <div style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:30px;align-items:stretch;">
+      <!-- MAP PLACEHOLDER -->
+      <div style="background:#fff;border:1px solid #ece4d3;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;">
+        <div style="flex:1;min-height:420px;background-color:#e8ece3;background-image:repeating-linear-gradient(0deg,rgba(18,41,77,0.05) 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,rgba(18,41,77,0.05) 0 1px,transparent 1px 40px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;position:relative;">
+          <span style="font-size:40px;">&#128205;</span>
+          <span style="font-family:monospace;font-size:13px;color:#6e7768;letter-spacing:1px;">[ Google Maps embed ]</span>
+          <span style="font-family:monospace;font-size:11px;color:#98a08d;">paste your embed &lt;iframe&gt; here</span>
+        </div>
+        <div style="padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
+          <div style="font-size:14px;color:#5a6577;"><strong style="color:#12294d;">Stephin International High School</strong> &middot; Near Krishna Mandir, Panvel</div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Stephin+International+High+School+Panvel" target="_blank" style="text-decoration:none;color:#b8891f;font-weight:700;font-size:14px;">Open in Maps &rarr;</a>
+        </div>
+      </div>
+
+      <!-- QUICK MESSAGE FORM -->
+      <div style="background:#12294d;border-radius:18px;padding:34px;color:#fff;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:26px;margin:0 0 8px;color:#fff;">Send a message</h3>
+        <p style="font-size:14.5px;color:#b6c2d6;margin:0 0 24px;line-height:1.6;">For admission enquiries by level, use the <a href="Admissions.dc.html" style="color:#e2c583;font-weight:600;">Admissions form</a>.</p>
+
+        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center;padding:30px 6px;">
+            <div style="width:58px;height:58px;border-radius:50%;background:rgba(226,197,131,0.15);border:1px solid #c69a3f;color:#e2c583;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 16px;">&#10003;</div>
+            <div style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:8px;">Message sent!</div>
+            <p style="font-size:14.5px;color:#b6c2d6;margin:0 0 20px;">Thanks for reaching out. We&rsquo;ll get back to you soon.</p>
+            <button onClick="{{ reset }}" style="background:transparent;border:1.5px solid rgba(255,255,255,0.35);color:#fff;font-weight:600;font-size:14px;padding:10px 20px;border-radius:8px;cursor:pointer;">Send another</button>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ showForm }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ onSubmit }}" style="display:flex;flex-direction:column;gap:14px;">
+            <input required value="{{ form.name }}" onChange="{{ onName }}" placeholder="Your name *" style="width:100%;padding:12px 14px;border:1.5px solid rgba(255,255,255,0.18);border-radius:9px;font-size:15px;background:rgba(255,255,255,0.06);color:#fff;">
+            <input required type="tel" value="{{ form.phone }}" onChange="{{ onPhone }}" placeholder="Phone *" style="width:100%;padding:12px 14px;border:1.5px solid rgba(255,255,255,0.18);border-radius:9px;font-size:15px;background:rgba(255,255,255,0.06);color:#fff;">
+            <input type="email" value="{{ form.email }}" onChange="{{ onEmail }}" placeholder="Email" style="width:100%;padding:12px 14px;border:1.5px solid rgba(255,255,255,0.18);border-radius:9px;font-size:15px;background:rgba(255,255,255,0.06);color:#fff;">
+            <textarea required value="{{ form.message }}" onChange="{{ onMessage }}" rows="4" placeholder="How can we help? *" style="width:100%;padding:12px 14px;border:1.5px solid rgba(255,255,255,0.18);border-radius:9px;font-size:15px;background:rgba(255,255,255,0.06);color:#fff;resize:vertical;"></textarea>
+            <button type="submit" style="background:#c69a3f;color:#12294d;border:none;font-weight:700;font-size:16px;padding:14px;border-radius:9px;cursor:pointer;box-shadow:0 4px 14px rgba(198,154,63,0.3);">Send Message</button>
+          </form>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { sent:false, form:{ name:'', phone:'', email:'', message:'' } };
+  setField(k, v) { this.setState({ form: { ...this.state.form, [k]: v } }); }
+  renderVals() {
+    return {
+      sent: this.state.sent,
+      showForm: !this.state.sent,
+      form: this.state.form,
+      onName:    (e) => this.setField('name', e.target.value),
+      onPhone:   (e) => this.setField('phone', e.target.value),
+      onEmail:   (e) => this.setField('email', e.target.value),
+      onMessage: (e) => this.setField('message', e.target.value),
+      onSubmit:  (e) => { e.preventDefault(); this.setState({ sent:true }); },
+      reset:     () => this.setState({ sent:false, form:{ name:'', phone:'', email:'', message:'' } }),
+    };
+  }
+}
+</script>
+</body>
+</html>
